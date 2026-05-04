@@ -1,0 +1,35 @@
+# Keywords to monitor
+# Posts/comments containing these keywords will be collected and analyzed
+# Matching is case-insensitive and supports partial matches
+
+keywords:
+  # Technology & AI
+  - artificial intelligence
+  - machine learning
+  - deep learning
+  - neural network
+  - chatgpt
+  - openai
+  - llm
+  
+  # Crypto & Blockchain
+  - blockchain
+  - cryptocurrency
+  - bitcoin
+  - ethereum
+  - smart contract
+  - defi
+  - nft
+  
+  # Security
+  - vulnerability
+  - exploit
+  - security breach
+  - hack
+  - data leak
+  
+  # General Tech
+  - startup
+  - innovation
+  - disruption
+  - tech industry

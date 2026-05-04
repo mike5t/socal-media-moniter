@@ -1,0 +1,51 @@
+# Twitter/X API Configuration
+twitter:
+  # Search queries to monitor
+  search_queries:
+    - "blockchain"
+    - "cryptocurrency" 
+    - "artificial intelligence"
+  
+  # Accounts to monitor (without @)
+  accounts:
+    - elonmusk
+    - OpenAI
+  
+  # Collection settings
+  tweets_per_query: 15
+  include_replies: true
+  scroll_count: 2  # Fewer scrolls to avoid detection
+  
+  # Authentication (Optional - avoids rate limits)
+  auth:
+    enabled: true
+    username: "Tshepan62977152" # Twitter handle (without @)
+    password: "Tshepang@4799"
+    email: "rosesmike7@gmail.com"         # Backup for verification
+
+# LLM Configuration (LM Studio - OpenAI Compatible)
+llm:
+  endpoint: "http://127.0.0.1:1234/v1/chat/completions"
+  model: "qwen2.5-32b-instruct"
+  timeout: 300  # 5 minutes - large models need more time
+  api_type: "openai"
+
+# Database Configuration
+database:
+  path: "data/social_listening.db"
+
+# Scheduler Configuration
+scheduler:
+  collection_interval_minutes: 15
+  analysis_interval_minutes: 15
+
+# API Server
+api:
+  host: "127.0.0.1"
+  port: 8000
+
+# Browser Configuration (for Playwright)
+browser:
+  headless: false  # Set to false to see the browser and debug
+  slow_mo: 200  # Slower actions to appear more human
+  timeout: 60000  # 60 second timeout
